@@ -15,9 +15,9 @@ Welcome to the toxic_waste wiki!
 **Output Data :** An integer representing the minimum packaging energy.
 
 **Data Constraints :** 
-1. A[i,j] in (0,99)
-2. N in (1,500)
-3. K <= N <= 1500     
+* A[i,j] in (0,99)
+* N in (1,500)
+* K <= N <= 1500     
 #The Algorithm
 
 It's an *optimisation problem* so we should first look for a good recurrence by inspecting the intrinsic properties of the problem.
