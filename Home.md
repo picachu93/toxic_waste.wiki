@@ -10,6 +10,6 @@ Welcome to the toxic_waste wiki!
 
 #The Algorithm
 
-It's an --optimisation problem-- so we should first look for a good recurrence by inspecting the intrinsic properties of the problem.
+It's an *optimisation problem* so we should first look for a good recurrence by inspecting the intrinsic properties of the problem.
 
 ##Find the optimal substructure
