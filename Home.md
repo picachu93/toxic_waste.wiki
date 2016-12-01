@@ -8,9 +8,16 @@ Welcome to the toxic_waste wiki!
 
 **Constraint :** We deliver substances to flasks in the original order.  
 
-#Data
+#The Data
 
-**Input Data :** From the first line of `stdin` we read N = # substances, K = # flasks.The next N - 1 rows contain N - i integers separated by space.  
+**Input Data :** From the first line of `stdin` we read N = # substances, K = # flasks.The next N - 1 rows contain in the ith row  N - i integers separated by a space.In the jth column of ith row there is the element A[i,j + 1].Keep in mind that A[i,j] == A[j,i] (symmetric) and A[i,i] == 0 (zero diagonal).
+
+**Output Data :** An integer representing the minimum packaging energy.
+
+**Data Constraints :** 
+1. A[i,j] in (0,99)
+2. N in (1,500)
+3. K <= N <= 1500     
 #The Algorithm
 
 It's an *optimisation problem* so we should first look for a good recurrence by inspecting the intrinsic properties of the problem.
