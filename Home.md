@@ -7,3 +7,9 @@ Welcome to the toxic_waste wiki!
 **Output :** The minimum energy which can be released by packaging the substances in some optimal manner.
 
 **Constraint :** We deliver substances to flasks in the original order.  
+
+#The Algorithm
+
+It's an --optimisation problem-- so we should first look for a good recurrence by inspecting the intrinsic properties of the problem.
+
+##Find the optimal substructure
