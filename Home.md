@@ -10,6 +10,8 @@ Welcome to the toxic_waste wiki!
 
 #The Data
 
+## Description
+
 **Input Data :** From the first line of `stdin` we read N = # substances, K = # flasks.The next N - 1 rows contain in the ith row  N - i integers separated by a space.In the jth column of ith row there is the element A[i,j + 1].Keep in mind that A[i,j] == A\[j,i\] (symmetric) and A[i,i] == 0 (zero diagonal).
 
 **Output Data :** An integer representing the minimum packaging energy.
@@ -18,6 +20,10 @@ Welcome to the toxic_waste wiki!
 * A[i,j] in (0,99)
 * N in (1,500)
 * K <= N <= 1500     
+
+##Reads and Prints
+
+
 
 #The Algorithm
 
