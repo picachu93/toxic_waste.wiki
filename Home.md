@@ -10,7 +10,7 @@ Welcome to the toxic_waste wiki!
 
 #Data
 
-**Input Data :** From the first line of stdin we read *N = #substances*, *K = #flasks*.The next *N - 1* 
+**Input Data :** From the first line of stdin we read N = #substances, K = #flasks.The next N - 1 rows contain N - i integers separated by space.  
 #The Algorithm
 
 It's an *optimisation problem* so we should first look for a good recurrence by inspecting the intrinsic properties of the problem.
