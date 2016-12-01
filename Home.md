@@ -18,6 +18,7 @@ Welcome to the toxic_waste wiki!
 * A[i,j] in (0,99)
 * N in (1,500)
 * K <= N <= 1500     
+
 #The Algorithm
 
 It's an *optimisation problem* so we should first look for a good recurrence by inspecting the intrinsic properties of the problem.
