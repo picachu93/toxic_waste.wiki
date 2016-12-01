@@ -8,6 +8,9 @@ Welcome to the toxic_waste wiki!
 
 **Constraint :** We deliver substances to flasks in the original order.  
 
+#Data
+
+**Input Data :** From the first line of stdin we read *N = #substances*, *K = #flasks*.The next *N - 1* 
 #The Algorithm
 
 It's an *optimisation problem* so we should first look for a good recurrence by inspecting the intrinsic properties of the problem.
