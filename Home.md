@@ -25,6 +25,32 @@ Welcome to the toxic_waste wiki!
 
 We read the elements from input stream.We firtsly assign zeroes to diagonal elements and the for `i = 0,1,...,N -2` we assign input elements for `j = 1,2,...,N-1` and symmetrics.
 
+``` c
+
+ for ( int i = 0; i < N; i++) {
+
+    A[i][i] = 0;
+
+  }
+
+  int offset = 1;
+  int j = offset;
+  for ( int i = 0; i < N - 1; i++) {
+
+    while (j < N) {
+
+      scanf("%d", &A[i][j]);
+      A[j][i] = A[i][j];
+      j++;
+    }
+
+    offset++;
+    j = offset;
+
+  }
+
+```
+
 #The Algorithm
 
 It's an *optimisation problem* so we should first look for a good recurrence by inspecting the intrinsic properties of the problem.
