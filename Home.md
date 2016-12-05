@@ -59,6 +59,6 @@ It's an *optimisation problem* so we should first look for a good recurrence by 
 
 In each case we should choose a substance index `k` up to which we suppose we have found a minimum-energy packaging using `j-1` flasks and the remainig `k+1 .. i` substances packaging into the jth flask.We don't know the `k` so we try every possible between `1 .. i`.The recurrence is :
                                          `E[i,j] = min_{1<= k <= i}{E[k,j - 1] + sum[k + 1,i]}`
-The total solution is given by `E[N,K]`.
-
+The total solution is given by `E[N,K]`.We should *precompute* the energy released after packaging `x .. y` substances in the same flask for all pairs `(x,y)`.
+ 
 ##Efficient implementation of recurrence
