@@ -23,7 +23,7 @@ Welcome to the toxic_waste wiki!
 
 ##Reads and Prints
 
-We read the elements from input stream.We firtsly assign zeroes to diagonal elements and the for `i = 0,1,...,N -2` we assign input elements for `j = 1,2,...,N-1` and symmetrics.
+We read the elements from input stream.We firtsly assign zeroes to diagonal elements and then we assign input elements to upper triangular part and symmetrics.
 
 ``` c
 
