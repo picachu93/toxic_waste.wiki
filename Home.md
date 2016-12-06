@@ -63,7 +63,7 @@ The total solution is given by `E[N,K]`.We should *precompute* the energy releas
 
 ``` c
 
-int sum (int ii, int jj, int dim) {
+int sum (int ii, int jj) {
 
   int t_sum = 0;
   for (int i = ii; i < jj; i++) {
@@ -79,6 +79,7 @@ int sum (int ii, int jj, int dim) {
   return t_sum;
 
 }
+
 
 ```
  
