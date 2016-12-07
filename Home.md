@@ -21,7 +21,7 @@ Welcome to the toxic_waste wiki!
 * N in (1,500)
 * K <= N <= 1500     
 
-##Reads and Prints
+##Acquisition
 
 We read the elements from input stream.We firtsly assign zeroes to diagonal elements and then we assign input elements to upper triangular part and symmetrics.
 
